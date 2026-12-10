@@ -34,7 +34,7 @@ Trabalho com dados geoespaciais aplicados a políticas públicas: da coleta e tr
 
 | Projeto | O que fiz | Stack |
 |---|---|---|
-| **[Portal IPS Rio 2026](https://github.com/lilianpintoipp/ips-rio-arcgis-hub)** — Índice de Progresso Social do Rio | Front-end do portal no ArcGIS Hub: cabeçalho, rodapé, páginas de dimensões, resultados e expediente; componentes visuais reutilizáveis | ArcGIS Hub · HTML · CSS · JS |
+| **[Portal IPS Rio 2026](https://github.com/lilianspinto/ips-rio-arcgis-hub)** — Índice de Progresso Social do Rio | Front-end do portal no ArcGIS Hub: cabeçalho, rodapé, páginas de dimensões, resultados e expediente; componentes visuais reutilizáveis | ArcGIS Hub · HTML · CSS · JS |
 | **Monitora RIO** — observatório de dados da Prefeitura (lançado em 11/2026) | Participação da coleta e tratamento de dados ao alinhamento com a equipe | SQL Server · Python · ArcGIS |
 | **Mapas temáticos e indicadores** (IPP) | Produção de mapas, índices e indicadores territoriais; integração com SIURB e DATA.RIO | ArcGIS Online/Enterprise · SQL |
 | **Georreferenciamento — ISP-RJ** (DRFC, 2023–2025) | Geoprocessamento e georreferenciamento de registros na plataforma de transbordo | ArcWeb · GIS |
