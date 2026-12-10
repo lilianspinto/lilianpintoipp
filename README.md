@@ -43,7 +43,7 @@ Trabalho com dados geoespaciais aplicados a políticas públicas: da coleta e tr
 
 ### 🎓 Formação / Education
 - **Graduação em Geografia** — UERJ (2022–2026)
-- Iniciação Científica (FAPERJ) — LACARTHE / UERJ-FEBF
+- Iniciação Científica (FAPERJ) — LACARTHE / UERJ
 - Cursos: eCognition (UERJ), Geotecnologia aplicada às geociências (UERJ), Dados geoespaciais (ISP), QGIS, Excel
 
 ### 🌐 Idiomas / Languages
